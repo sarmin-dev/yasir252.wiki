@@ -1,1 +1,0 @@
-<b>Copyright © 2025</b>
